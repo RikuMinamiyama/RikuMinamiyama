@@ -5,9 +5,7 @@ Age: 26
 
 ## Skills
 
-### Cloud
-
-[![Markup Language](https://skillicons.dev/icons?i=aws&theme=dark)](https://skillicons.dev)
+### Amazon Web Services
 
 - AWS Certified Cloud Practitioner
 - AWS Certified AI Practitioner
